@@ -1,1 +1,5 @@
-streamlit, torch, torchvision, Pillow, pandas
+streamlit
+torch
+torchvision
+Pillow
+pandas
